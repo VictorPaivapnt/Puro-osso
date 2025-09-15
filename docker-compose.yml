@@ -1,0 +1,30 @@
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: puro-osso-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: puro-osso
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres123
+      POSTGRES_INITDB_ARGS: "--encoding=UTF-8 --lc-collate=C --lc-ctype=C"
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./initdb:/docker-entrypoint-initdb.d
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - puro-osso-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d puro-osso"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+
+volumes:
+  postgres_data:
+
+networks:
+  puro-osso-network:
+    driver: bridge

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puro Osso - Sistema de Gestão Médica</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            padding: 40px;
+            max-width: 800px;
+            width: 90%;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 1.2em;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .menu-item {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 30px 20px;
+            border-radius: 15px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .menu-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+
+        .menu-item.clientes {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .menu-item.consultas {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+
+        .menu-item.medicos {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+
+        .menu-item.relatorios {
+            background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+        }
+
+        .menu-item.ossos {
+            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+        }
+
+        .menu-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .menu-title {
+            font-size: 1.3em;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .menu-description {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+
+        .footer {
+            margin-top: 40px;
+            color: #666;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🦴</div>
+        <h1>Puro Osso</h1>
+        <p class="subtitle">Sistema de Gestão Médica Completo</p>
+        
+        <div class="menu-grid">
+            <a href="/clientes.html" class="menu-item clientes">
+                <span class="menu-icon">👥</span>
+                <div class="menu-title">Gerenciar Clientes</div>
+                <div class="menu-description">Cadastro e controle de pacientes</div>
+            </a>
+            
+            <a href="/consultas.html" class="menu-item consultas">
+                <span class="menu-icon">📅</span>
+                <div class="menu-title">Gerenciar Consultas</div>
+                <div class="menu-description">Agendamentos e histórico médico</div>
+            </a>
+            
+            <a href="/medicos.html" class="menu-item medicos">
+                <span class="menu-icon">👨‍⚕️</span>
+                <div class="menu-title">Gerenciar Médicos</div>
+                <div class="menu-description">Cadastro da equipe médica</div>
+            </a>
+            
+            <a href="/relatorios.html" class="menu-item relatorios">
+                <span class="menu-icon">📊</span>
+                <div class="menu-title">Relatórios</div>
+                <div class="menu-description">Análises e estatísticas</div>
+            </a>
+            
+        </div>
+        
+        <div class="footer">
+            <p>© 2024 Puro Osso - Sistema desenvolvido para gestão médica eficiente</p>
+        </div>
+    </div>
+</body>
+</html>
